@@ -40,10 +40,10 @@ Mã sinh viên:
 
 ## Bài 6 · Log sampling
 
-1. 
-2. 
-3. 
-4. 
+1. Trên 5.000 trace, mình giữ 8.538 trong 50.000 log, giảm 5,86 lần (82,92%) và giữ đủ 98/98 log ERROR. Riêng 567 trace có ERROR, WARN, thời gian xử lý trên 10 giây hoặc chi phí trên 1 USD đã chiếm 5.670 log. Vì phải giữ toàn bộ nhóm này, ngay cả khi bỏ hết log thông thường thì mức giảm cũng chỉ đạt 8,82 lần. Với 1 triệu log/ngày và 4 KB/log, chi phí ước tính giảm từ 2,10 xuống 0,36 USD/ngày.
+2. Mình dùng chung bucket(trace_id) để các log cùng mức trong một trace được chọn nhất quán. Với trace bình thường, bucket dưới 1% giữ cả INFO và DEBUG, từ 1% đến dưới 10% chỉ giữ INFO. Nếu chọn ngẫu nhiên từng log, mình có thể thấy kết quả gọi công cụ nhưng thiếu bước dẫn đến lời gọi đó.
+3. Head sampling quyết định ngay khi request bắt đầu, lúc chưa biết tổng thời gian và chi phí. Một request ban đầu bình thường có thể phải thử lại nhiều lần rồi vượt 10 giây hoặc 1 USD. Tail sampling cho phép mình đợi trace kết thúc để giữ trọn các bước gây chậm hoặc phát sinh chi phí.
+4. Khi cần điều tra, mình sẽ tạm tăng tỷ lệ lấy mẫu DEBUG cho nhóm request bình thường của tính năng đang gặp vấn đề. Mình sẽ đặt giới hạn số log mỗi giờ, giảm mẫu ở các nhóm bình thường khác để bù và tự động khôi phục tỷ lệ cũ khi hết thời gian điều tra. Các trace bắt buộc vẫn được giữ đầy đủ.
 
 ## Bài 7 · Cut-validation gate
 
