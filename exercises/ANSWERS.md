@@ -33,7 +33,18 @@ Mình vẽ biểu đồ từ [dữ liệu quét ngưỡng](pareto.csv). Bốn ng
 1. Với Sonnet, tỷ lệ cache hit hòa vốn là 20,8% cho TTL 5 phút và 51,3% cho TTL 1 giờ. Mình sẽ chọn TTL 1 giờ nếu nhiều request dùng lại cùng prefix sau hơn 5 phút và khoản tiết kiệm đủ bù phí ghi cao hơn. Ví dụ, nếu TTL 5 phút đạt 80% hit thì TTL 1 giờ phải đạt trên 87,7% để rẻ hơn, vì hệ số chi phí prefix phải thỏa mãn 2 − 1,95h < 0,29.
 2. Khi đặt system, policy và tools trước mã đơn, cả 10 request dùng chung 8.000 token đầu nên mình ghi nhận 9 hit và 1 miss. Đặt mã đơn lên đầu khiến mỗi mã mới tạo một khóa cache khác. Chỉ A1 và B2 lặp lại nên có 2 hit và 8 miss. Mỗi lần miss vẫn phải ghi prefix với giá gấp 1,25 lần giá input thường ở TTL 5 phút. Nếu mọi mã đơn đều khác nhau, tỷ lệ hit sẽ là 0%.
 3. Với 80% hit và TTL 5 phút, 500 token đầu ra tốn 0,005 USD, chiếm 49,8% tổng chi phí 0,01004 USD mỗi request. Ở mức 100.000 request/ngày trong 30 ngày, chi phí giảm từ 64.200 xuống 30.120 USD. Tiếp theo, mình sẽ thử rút gọn câu trả lời, loại bỏ nội dung lặp và kiểm tra lại tỷ lệ giải quyết đúng trước khi áp dụng.
-4. (Tuỳ chọn) Mình mới mô phỏng tỷ lệ hit bằng Python, chưa đo thời gian đến token đầu tiên trên llama.cpp.
+4. Mình chạy [thí nghiệm trên llama.cpp](ex04_prompt_caching/benchmark_llama.py) bản 12977 với Qwen3-0.6B-Q4_K_M trên CPU, 4 luồng, 1 slot, cửa sổ ngữ cảnh 4.096 token và `--cache-ram 0`. Mỗi cách sắp xếp dùng cùng chuỗi 10 yêu cầu trong 4 lượt, đảo thứ tự thử giữa các lượt. Mình lặp phần chính sách 32 lần để tạo prefix dài và loại yêu cầu làm nóng khỏi thống kê.
+
+   Mình quy ước một lượt hit khi ít nhất 50% token đầu vào được dùng lại, để vài token chung ở đầu câu không bị tính là hit. Mình lấy số token dùng lại từ `timings.cache_n` và số token xử lý mới từ `timings.prompt_n` theo [tài liệu llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). Mình đo TTFT từ lúc gửi yêu cầu đến khi nhận phần nội dung đầu tiên và so sánh trung vị của 40 yêu cầu mỗi cách.
+
+   Kết quả từ [80 yêu cầu đo trên máy](llama_cache.csv)
+
+   | Cách sắp xếp | Cache hit | Tỷ lệ token dùng lại | TTFT trung vị |
+   |---|---:|---:|---:|
+   | Phần ổn định trước | 36/40 (90%) | 87,4% | 130,48 ms |
+   | Mã đơn trước | 0/40 (0%) | 1,1% | 1.965,23 ms |
+
+   Mình đo được TTFT trung vị giảm 93,4% khi đặt phần ổn định trước. Sau yêu cầu đầu mỗi lượt, cách này dùng lại 308/317 token, còn cách đặt mã đơn trước chỉ dùng lại 4/317 token. Trong mô phỏng ở câu 2, A1 và B2 lặp lại nên có 2 hit vì mọi khóa đều được lưu. Khi chạy một slot và tắt bộ lưu nhiều phiên, hai mã này không xuất hiện liên tiếp nên không tạo hit. Thời gian đo phụ thuộc vào máy và độ dài prompt thực tế.
 
 ## Bài 5 · Semantic-cache trap
 
