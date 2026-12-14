@@ -47,7 +47,7 @@ Mã sinh viên:
 
 ## Bài 7 · Cut-validation gate
 
-1. 
-2. 
-3. 
-4. 
+1. Phương án chỉ dùng Haiku rẻ nhất với 0,00049 USD mỗi ticket giải quyết được, giảm khoảng 94% so với Sonnet. Tuy nhiên, điểm đánh giá chỉ đạt 81,8%, dưới ngưỡng 90% và giảm 10,2 điểm phần trăm so với mức gốc 92%, vượt giới hạn 2 điểm phần trăm. Mình chọn cascade Haiku → Sonnet ở ngưỡng 0,6 vì đây là phương án duy nhất vượt qua cả 5 kiểm tra, tiết kiệm khoảng 76%.
+2. Khi tắt hết máy chủ ban đêm, điểm đánh giá vẫn là 92% nhưng độ trễ p95 lên tới 9.400 ms và thời gian đến token đầu tiên (TTFT) p95 là 8.900 ms, vượt giới hạn tương ứng 4.000 ms và 800 ms. Mình sẽ khởi động máy trước giờ cao điểm và chuyển các yêu cầu hiếm gặp ban đêm sang API Sonnet trong lúc máy chưa sẵn sàng. Sau đó mình sẽ đo lại cả hai chỉ số và tính cả phí API để kiểm tra khoản tiết kiệm thực tế.
+3. Đặt mã đơn lên đầu làm giảm khả năng dùng lại prefix. Chi phí mỗi ticket giải quyết được tăng từ 0,00819 lên 0,00910 USD, tức khoảng 11%. Mình sẽ chặn thay đổi này vì mục tiêu là giảm chi phí. Nếu chi phí bằng mức gốc thì cũng chưa có khoản tiết kiệm nào.
+4. Mình sẽ chạy gate trong CI khi có thay đổi cấu hình router và trước khi triển khai. Mã thoát 1 sẽ chặn triển khai, đồng thời lưu kết quả để nhóm xem lý do. Mình đề xuất chỉ cho phép ngoại lệ khi người phụ trách dịch vụ và trưởng nhóm kỹ thuật cùng phê duyệt, ghi rõ lý do, thời hạn và phương án khôi phục cấu hình cũ.
