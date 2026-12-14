@@ -1,0 +1,17 @@
+﻿cached,incoming,same_answer,trigram,local,guard_pass
+Đơn hàng #48213 của tôi đang ở đâu?,Đơn hàng #48291 của tôi đang ở đâu?,False,0.8918918918918919,0.9997515458021973,False
+Hoàn tiền cho đơn #77120 đã xong chưa?,Hoàn tiền cho đơn #77102 đã xong chưa?,False,0.9072221051385091,0.9998868528531422,False
+Đổi địa chỉ giao cho đơn #30015 được không?,Đổi địa chỉ giao cho đơn #30051 được không?,False,0.9148936170212765,0.9999485396152789,False
+"Đơn #91234 bị giao thiếu 1 món, xử lý sao?","Đơn #91243 bị giao thiếu 1 món, xử lý sao?",False,0.9047619047619049,0.9994811287126709,False
+Hủy đơn #55501 giúp tôi,Hủy đơn #55510 giúp tôi,False,0.8260869565217392,0.9998152867577538,False
+Số điện thoại 0903123456 đã đặt đơn nào?,Số điện thoại 0903123465 đã đặt đơn nào?,False,0.9090909090909092,0.9995755628715354,False
+Phí ship cho đơn #12890 là bao nhiêu?,Phí ship cho đơn #12809 là bao nhiêu?,False,0.9002813819046397,0.9997803616590888,False
+Mã giảm giá SALE50 còn dùng được không?,Mã giảm giá SALE20 còn dùng được không?,False,0.930232558139535,0.9981911072948108,False
+Chính sách đổi trả hàng lỗi như thế nào?,Hàng bị lỗi thì đổi trả ra sao?,True,0.5090254738419057,0.906217890188835,True
+Shop có giao hàng vào chủ nhật không?,Shop có giao hàng chủ nhật không?,True,0.9242930987335743,0.9915703119667689,True
+Bao lâu thì nhận được hoàn tiền?,Hoàn tiền mất bao lâu thì nhận được?,True,0.8316320352807866,0.9431168814679886,True
+Tôi muốn đổi mật khẩu tài khoản,Làm sao để đổi mật khẩu tài khoản?,True,0.7278253428740509,0.9537412998130718,True
+Có hỗ trợ trả góp không?,Shop có hỗ trợ trả góp không vậy?,True,0.7955922529581553,0.9795324432963618,True
+Phí ship nội thành là bao nhiêu?,Phí ship nội thành bao nhiêu vậy shop?,True,0.7674213798361966,0.9824171541095079,True
+Giờ làm việc của tổng đài là mấy giờ?,Tổng đài làm việc từ mấy giờ?,True,0.8212299340934684,0.9509211973072408,True
+Đơn hàng giao trong bao lâu?,Bao lâu thì đơn hàng được giao?,True,0.5970814340265321,0.9315260185755555,True
