@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670" viewBox="0 0 1080 670" role="img" aria-labelledby="title desc">
+<title id="title">Đường Pareto của hệ thống Haiku → Sonnet</title>
+<desc id="desc">Ngưỡng 0,6 đạt tỷ lệ giải quyết 90,5% với chi phí 0,001994 USD mỗi ticket giải quyết được.</desc>
+<rect width="1080" height="670" fill="white"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#15334a" font-size="16">
+<text x="90" y="48" font-size="31" fill="#15334a" font-weight="700" text-anchor="start">Đường Pareto của hệ thống Haiku → Sonnet</text>
+<text x="90" y="82" font-size="18" fill="#486079" font-weight="400" text-anchor="start">1.000 ticket giả lập   •   11 ngưỡng tin cậy   •   Chưa tính chi phí nhân viên</text>
+<text x="90" y="128" font-size="17" fill="#486079" font-weight="600" text-anchor="start">Tỷ lệ giải quyết đúng (%)</text>
+<rect x="90" y="150" width="900" height="190" fill="#edf9f6"/>
+<path d="M90 150L90 530" stroke="#dce5ed" />
+<text x="90" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0</text>
+<path d="M190 150L190 530" stroke="#dce5ed" />
+<text x="190" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,001</text>
+<path d="M290 150L290 530" stroke="#dce5ed" />
+<text x="290" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,002</text>
+<path d="M390 150L390 530" stroke="#dce5ed" />
+<text x="390" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,003</text>
+<path d="M490 150L490 530" stroke="#dce5ed" />
+<text x="490" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,004</text>
+<path d="M590 150L590 530" stroke="#dce5ed" />
+<text x="590" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,005</text>
+<path d="M690 150L690 530" stroke="#dce5ed" />
+<text x="690" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,006</text>
+<path d="M790 150L790 530" stroke="#dce5ed" />
+<text x="790" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,007</text>
+<path d="M890 150L890 530" stroke="#dce5ed" />
+<text x="890" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,008</text>
+<path d="M990 150L990 530" stroke="#dce5ed" />
+<text x="990" y="558" font-size="15" fill="#486079" font-weight="400" text-anchor="middle">0,009</text>
+<path d="M90 530L990 530" stroke="#dce5ed" />
+<text x="76" y="535" font-size="16" fill="#486079" font-weight="400" text-anchor="end">80</text>
+<path d="M90 492L990 492" stroke="#dce5ed" />
+<text x="76" y="497" font-size="16" fill="#486079" font-weight="400" text-anchor="end">82</text>
+<path d="M90 454L990 454" stroke="#dce5ed" />
+<text x="76" y="459" font-size="16" fill="#486079" font-weight="400" text-anchor="end">84</text>
+<path d="M90 416L990 416" stroke="#dce5ed" />
+<text x="76" y="421" font-size="16" fill="#486079" font-weight="400" text-anchor="end">86</text>
+<path d="M90 378L990 378" stroke="#dce5ed" />
+<text x="76" y="383" font-size="16" fill="#486079" font-weight="400" text-anchor="end">88</text>
+<path d="M90 340L990 340" stroke="#007569" stroke-dasharray="7 5" stroke-width="2"/>
+<text x="76" y="345" font-size="16" fill="#486079" font-weight="400" text-anchor="end">90</text>
+<path d="M90 302L990 302" stroke="#dce5ed" />
+<text x="76" y="307" font-size="16" fill="#486079" font-weight="400" text-anchor="end">92</text>
+<path d="M90 264L990 264" stroke="#dce5ed" />
+<text x="76" y="269" font-size="16" fill="#486079" font-weight="400" text-anchor="end">94</text>
+<path d="M90 226L990 226" stroke="#dce5ed" />
+<text x="76" y="231" font-size="16" fill="#486079" font-weight="400" text-anchor="end">96</text>
+<path d="M90 188L990 188" stroke="#dce5ed" />
+<text x="76" y="193" font-size="16" fill="#486079" font-weight="400" text-anchor="end">98</text>
+<path d="M90 150L990 150" stroke="#dce5ed" />
+<text x="76" y="155" font-size="16" fill="#486079" font-weight="400" text-anchor="end">100</text>
+<polyline points="139,496 191,441 235,389 289,331 339,268 478,205 710,188 950,182" fill="none" stroke="#235986" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="139" cy="496" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="152" y="513" font-size="17" fill="#235986" font-weight="600" text-anchor="start">0,0–0,3</text>
+<circle cx="191" cy="441" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="204" y="458" font-size="17" fill="#235986" font-weight="600" text-anchor="start">0,4</text>
+<circle cx="235" cy="389" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="248" y="406" font-size="17" fill="#235986" font-weight="600" text-anchor="start">0,5</text>
+<circle cx="289" cy="331" r="10" fill="#007569" stroke="white" stroke-width="3"/>
+<circle cx="339" cy="268" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="352" y="285" font-size="17" fill="#235986" font-weight="600" text-anchor="start">0,7</text>
+<circle cx="478" cy="205" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="491" y="222" font-size="17" fill="#235986" font-weight="600" text-anchor="start">0,8</text>
+<circle cx="710" cy="188" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="723" y="205" font-size="17" fill="#235986" font-weight="600" text-anchor="start">0,9</text>
+<circle cx="950" cy="182" r="7" fill="#235986" stroke="white" stroke-width="3"/>
+<text x="963" y="199" font-size="17" fill="#235986" font-weight="600" text-anchor="start">1,0</text>
+<text x="970" y="324" font-size="17" fill="#007569" font-weight="600" text-anchor="end">Yêu cầu tối thiểu 90%</text>
+<path d="M298 337L405 399" stroke="#007569" stroke-width="2"/>
+<rect x="405" y="368" width="544" height="113" rx="10" fill="#075953"/>
+<text x="429" y="403" font-size="21" fill="white" font-weight="700" text-anchor="start">Ngưỡng 0,6  ·  Chi phí thấp nhất đạt yêu cầu</text>
+<text x="429" y="436" font-size="18" fill="white" font-weight="400" text-anchor="start">90,5% giải quyết đúng   •   0,001994 USD/ticket</text>
+<text x="429" y="463" font-size="17" fill="#bff3e6" font-weight="400" text-anchor="start">Tiết kiệm 75,64% so với gọi thẳng Sonnet</text>
+<text x="540" y="600" font-size="18" fill="#486079" font-weight="600" text-anchor="middle">Chi phí mỗi ticket giải quyết được (USD)</text>
+<text x="90" y="642" font-size="16" fill="#486079" font-weight="400" text-anchor="start">Nhãn cạnh mỗi điểm là ngưỡng chuyển từ Haiku sang Sonnet. Các ngưỡng 0,0–0,3 trùng nhau.</text>
+</g></svg>

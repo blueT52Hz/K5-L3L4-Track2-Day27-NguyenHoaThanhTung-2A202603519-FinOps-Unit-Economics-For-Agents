@@ -19,6 +19,10 @@ Mã sinh viên: 2A202603519
 
 ## Bài 3 · Routing & cascade theo Pareto
 
+![Đường Pareto của 11 ngưỡng Haiku → Sonnet. Ngưỡng 0,6 đạt 90,5% với chi phí thấp nhất trong nhóm đạt yêu cầu.](pareto.svg)
+
+Mình vẽ biểu đồ từ [dữ liệu quét ngưỡng](pareto.csv). Bốn ngưỡng từ 0,0 đến 0,3 trùng nhau vì không có ticket nào chuyển lên Sonnet.
+
 1. Với yêu cầu giải quyết ít nhất 90% ticket và chưa tính phí nhân viên, mình chọn ngưỡng 0,6. Trong 1.000 ticket giả lập, Haiku chuyển 174 ticket lên Sonnet và cả hệ thống giải quyết đúng 905 ticket (90,5%). Chi phí mỗi ticket giải quyết được giảm từ 0,008186 USD khi gọi thẳng Sonnet xuống 0,001994 USD, tiết kiệm 75,64%. Đổi lại, tỷ lệ giải quyết giảm 7,8 điểm phần trăm.
 2. Khi nhân viên xử lý mỗi ticket còn lại với giá 1,50 USD, ngưỡng tốt nhất trong 11 ngưỡng đã thử tăng lên 1,0. Số ticket cần nhân viên giảm từ 95 xuống 17 so với ngưỡng 0,6, tiết kiệm 117 USD tiền nhân công. Tuy vậy, mình sẽ gọi thẳng Sonnet trong kịch bản này vì chi phí mỗi ticket giải quyết được là 0,03413 USD, thấp hơn mức 0,03454 USD của cascade tốt nhất.
 3. Khi chưa tính phí nhân viên, chỉ ngưỡng 1,0 đắt hơn gọi thẳng Sonnet. Mọi ticket đều gọi cả Haiku và Sonnet, nên chi phí tăng 5% dù tỷ lệ giải quyết vẫn là 98,3%. Khi tính phí nhân viên 1,50 USD, cả 11 ngưỡng đều đắt hơn gọi thẳng Sonnet trên tập này.
