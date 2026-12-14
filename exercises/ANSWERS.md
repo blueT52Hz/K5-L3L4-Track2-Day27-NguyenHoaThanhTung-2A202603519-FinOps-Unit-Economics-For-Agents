@@ -13,9 +13,9 @@ Mã sinh viên:
 
 ## Bài 2 · Visibility & attribution
 
-1. 
-2. 
-3. 
+1. Trong dữ liệu prod đã phân bổ, acme đứng đầu với 0,1320 USD (40,8%), tiếp theo là lawfirm với 0,1160 USD (35,8%). Khoản chưa xác định tenant là 0,0270 USD (8,3%), lớn hơn chênh lệch 0,0160 USD. Nếu toàn bộ khoản đó thuộc lawfirm thì lawfirm sẽ đứng đầu với 0,1430 USD. Vì vậy cần đối soát trước khi kết luận.
+2. Trước khi gọi model, gateway lấy user_id từ phiên đăng nhập hoặc tài khoản dịch vụ đã xác thực, feature từ cấu hình endpoint và model từ quyết định định tuyến. Chỉ từ chối khi vẫn thiếu trường bắt buộc sau bước bổ sung. Trong mẫu, req-007 thiếu user_id và req-008 thiếu feature, chiếm tổng cộng 5,8% chi phí prod. Tenant cần được kiểm tra riêng vì không thuộc ba trường bắt buộc.
+3. Mình chọn showback để các tenant đối soát báo cáo trước khi thu phí, vì vẫn còn 8,3% chi phí chưa xác định được tenant. Rủi ro là các nhóm ít có động lực giảm chi phí khi chưa phải trả tiền trực tiếp. Có thể đặt ngân sách và gửi cảnh báo khi từng nhóm vượt ngưỡng.
 
 ## Bài 3 · Routing & cascade theo Pareto
 
