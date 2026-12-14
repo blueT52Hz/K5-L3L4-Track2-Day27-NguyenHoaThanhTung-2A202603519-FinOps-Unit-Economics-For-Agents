@@ -33,10 +33,10 @@ Mã sinh viên:
 
 ## Bài 5 · Semantic-cache trap
 
-1. 
-2. 
-3. 
-4. (tuỳ chọn)
+1. Ở ngưỡng 0,85, mình ghi nhận 8 lượt dùng cache trên 16 cặp câu hỏi. Trong đó 7 lượt sai, nên tỷ lệ sai là 7/8 = 87,5%. Ví dụ, hai câu hỏi về đơn #48213 và #48291 có độ tương đồng 0,892. Dùng lại câu trả lời có thể khiến khách nhận nhầm trạng thái giao hàng hoặc thấy thông tin đơn của người khác. Sau khi kiểm tra mã định danh, mình giữ được 1 lượt đúng và chặn cả 7 lượt sai.
+2. Tăng ngưỡng lên 0,95 khiến cả 16 cặp đều trượt cache, kể cả cặp hỏi về giao hàng chủ nhật có cùng đáp án (0,924). Tỷ lệ sai hiển thị 0% vì không có lượt dùng cache nào. Khi đó cache cũng không tiết kiệm được lần gọi model nào.
+3. Bộ lọc chỉ so sánh các từ chứa chữ số. Hai câu “Đơn #77 đã giao” và “Đơn #77 chưa giao” có cùng mã nhưng trái nghĩa. Bộ lọc cũng bỏ qua khác biệt giữa “thứ hai” và “thứ ba” khi ngày được viết bằng chữ.
+4. Mình dùng embedding trigram offline, chưa thử Gemini. Nếu chỉ điểm của các cặp cùng đáp án tăng, số lượt đúng có thể tăng và tỷ lệ sai giảm dù số lượt sai vẫn giữ nguyên. Nếu mô hình cũng cho điểm cao hơn với các cặp khác mã đơn, số lượt sai có thể tăng. Để đánh giá, mình sẽ so sánh cả số lượt đúng và số lượt sai trên cùng tập dữ liệu, trước và sau khi kiểm tra mã định danh.
 
 ## Bài 6 · Log sampling
 
